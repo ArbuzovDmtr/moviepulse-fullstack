@@ -1,0 +1,169 @@
+/* ══════════════════════════════════════════════════════════════
+   NAVBAR  (FrontLayout.html — Component 1)
+══════════════════════════════════════════════════════════════ */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  height: 60px;
+  background: rgba(10, 10, 10, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar__logo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-decoration: none;
+  color: var(--text);
+  user-select: none;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+.navbar__logo-icon {
+  width: 28px;
+  height: 28px;
+  background: var(--accent);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.navbar__logo-icon svg {
+  width: 16px;
+  height: 16px;
+  fill: #fff;
+}
+.navbar__logo-text {
+  font-family: var(--font-display);
+  font-size: 22px;
+  letter-spacing: 1.5px;
+  line-height: 1;
+}
+
+.navbar__search {
+  position: relative;
+  width: 320px;
+}
+.navbar__search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+  display: flex;
+}
+.navbar__search-icon svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.navbar__input {
+  width: 100%;
+  height: 38px;
+  padding: 0 36px 0 40px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  color: var(--text);
+  font-size: 13.5px;
+  outline: none;
+  transition: border-color var(--transition), background var(--transition);
+}
+.navbar__input::placeholder { color: var(--text-muted); }
+.navbar__input:focus {
+  border-color: var(--accent);
+  background: var(--surface-3);
+}
+.navbar__input--active {
+  border-color: var(--accent);
+  background: var(--surface-3);
+}
+.navbar__clear {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  display: flex;
+  padding: 2px;
+  transition: color var(--transition);
+}
+.navbar__clear:hover { color: var(--text); }
+
+/* ─── Nav links ──────────────────────────────────────────────── */
+.navbar__nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 24px;
+}
+
+.navbar__nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 12px;
+  height: 34px;
+  border-radius: var(--radius-pill);
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color var(--transition), background var(--transition);
+}
+.navbar__nav-link:hover {
+  color: var(--text);
+  background: var(--surface-2);
+}
+.navbar__nav-link--active {
+  color: var(--accent);
+  background: var(--accent-dim);
+}
+
+/* ─── Watchlist nav button ───────────────────────────────────── */
+.navbar__watchlist-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 16px;
+  height: 36px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition);
+  flex-shrink: 0;
+}
+.navbar__watchlist-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.navbar__watchlist-btn--active {
+  background: var(--accent-dim);
+  border-color: var(--accent);
+  color: var(--accent);
+}

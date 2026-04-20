@@ -1,0 +1,114 @@
+/* ══════════════════════════════════════════════════════════════
+   HERO  (FrontLayout.html — Component 2)
+══════════════════════════════════════════════════════════════ */
+.hero {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+.hero__backdrop {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 20%;
+  filter: brightness(0.45);
+  transition: opacity 0.6s ease;
+}
+.hero__gradient {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, #0a0a0a 30%, transparent 65%),
+    linear-gradient(to top,   #0a0a0a 0%,  transparent 50%);
+}
+.hero__content {
+  position: relative;
+  padding: 0 48px 52px;
+  max-width: 560px;
+}
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: var(--accent-dim);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-pill);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.hero__title {
+  font-family: var(--font-display);
+  font-size: 58px;
+  line-height: 1;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+.hero__meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+  font-size: 13.5px;
+  color: var(--text-secondary);
+}
+.hero__meta-rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text);
+  font-weight: 600;
+}
+.hero__meta-rating svg {
+  width: 14px;
+  height: 14px;
+  fill: var(--accent);
+}
+.hero__meta-dot {
+  width: 3px;
+  height: 3px;
+  background: var(--text-muted);
+  border-radius: 50%;
+}
+.hero__plot {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin-bottom: 22px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.hero__actions {
+  display: flex;
+  gap: 10px;
+}
+.hero__indicators {
+  position: absolute;
+  bottom: 24px;
+  right: 48px;
+  display: flex;
+  gap: 6px;
+}
+.hero__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  transition: all var(--transition);
+  cursor: pointer;
+  border: none;
+  padding: 0;
+}
+.hero__dot--active {
+  width: 20px;
+  border-radius: 3px;
+  background: var(--accent);
+}

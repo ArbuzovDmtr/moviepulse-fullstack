@@ -1,0 +1,9 @@
+/* ══════════════════════════════════════════════════════════════
+   HOME PAGE
+══════════════════════════════════════════════════════════════ */
+.home-page { padding-bottom: 60px; }
+
+.home-page__hero-skeleton {
+  height: 500px;
+  background: var(--surface);
+}

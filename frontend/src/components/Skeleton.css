@@ -1,0 +1,27 @@
+/* ══════════════════════════════════════════════════════════════
+   SKELETON / LOADING STATE  (FrontLayout.html — Component 10)
+══════════════════════════════════════════════════════════════ */
+@keyframes shimmer {
+  0%   { background-position: -600px 0; }
+  100% { background-position:  600px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--surface) 25%, var(--surface-2) 50%, var(--surface) 75%);
+  background-size: 1200px 100%;
+  animation: shimmer 1.6s infinite;
+  border-radius: var(--radius-sm);
+}
+.skeleton--card {
+  width: 140px;
+  height: 205px;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+.skeleton--card-grid {
+  height: 220px;
+  border-radius: var(--radius-md);
+}
+.skeleton--text    { height: 14px; width: 160px; }
+.skeleton--text-sm { height: 12px; width: 80px; }
+.skeleton--title   { height: 40px; width: 280px; }
+.skeleton--poster  { width: 240px; height: 360px; border-radius: var(--radius-lg); }

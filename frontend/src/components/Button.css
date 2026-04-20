@@ -1,0 +1,37 @@
+/* ══════════════════════════════════════════════════════════════
+   BUTTONS  (FrontLayout.html — Component 3)
+══════════════════════════════════════════════════════════════ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 22px;
+  height: 40px;
+  border-radius: var(--radius-pill);
+  font-size: 13.5px;
+  font-weight: 600;
+  border: none;
+  outline: none;
+  transition: background var(--transition), transform var(--transition), border-color var(--transition);
+  white-space: nowrap;
+}
+.btn:active { transform: scale(0.97); }
+.btn svg    { width: 16px; height: 16px; flex-shrink: 0; }
+
+/* Primary */
+.btn--primary { background: var(--accent); color: #fff; }
+.btn--primary:hover { background: var(--accent-hover); }
+
+/* Ghost */
+.btn--ghost { background: transparent; color: var(--text); border: 1px solid var(--border); }
+.btn--ghost:hover { background: var(--surface-2); border-color: var(--text-muted); }
+
+/* Ghost Accent */
+.btn--ghost-accent { background: var(--accent-dim); color: var(--accent); border: 1px solid var(--accent); }
+.btn--ghost-accent:hover { background: rgba(232, 114, 28, 0.25); }
+
+/* Icon only */
+.btn--icon { width: 40px; padding: 0; justify-content: center; }
+
+/* Small */
+.btn--sm { height: 32px; padding: 0 14px; font-size: 12.5px; }
